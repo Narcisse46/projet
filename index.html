@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Narcisse HOUNFODJI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1><span class="prenom">Sèdjro Narcisse </span> <span class="nom">HOUNFODJI</span></h1>
+        <nav>
+            <ul class="menu">
+                <li><a href="acceuil.html"><span>Acceuil</span></a></li>
+                <li><a href="apropos.html"><span>À propos</span></a></li>
+                <li><a href="projets.html"><span>Projets</span></a></li>
+                <li><a href="competences.html"><span>Compétences</span></a></li>
+                <li><a href="contact.html"><span>Contact</span></a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="section" id="acceuil">
+        <div class="presentation">
+            <p>Je suis Sédjro Narcisse <span class="nom">HOUNFODJI</span>, Développeur en devenir <br> passionné par le web et le design ! <br></p>
+            <button id="btnProjet">Voir mes projets</button>
+            <img id="image1" src="C:\Users\etudiant\Desktop\dev\Projet\images\web.jpg" alt="image web">
+        </div>
+    </section>
+    <section class="apropos">
+      <h2>À propos</h2>
+      <p>
+        Je m'appelle Sédjro Narcisse <span class="nom">HOUNFODJI</span>, ingénieur agronome
+        en sélection et amélioration des plantes <br> passionné par la création de sites web modernes et interactifs.<br> <br>
+        Je suis actuellement une formation en développement web et j’approfondis JavaScript, HTML et CSS.<br> <br>
+        J'adore transformer mes idées en projets concrets et expérimenter avec les nouvelles technologies. <br><br>
+        <a href="C:\Users\etudiant\Desktop\dev\Projet\CV_Sedjro.pdf" >Télécharger mon CV</a>
+      </p>
+      <img src="C:\Users\etudiant\Desktop\dev\Projet\images\Photo.jpeg" alt="Photo" class="photocercle" />
+      </section>
+   <section id="pro" class="pro">
+    <h2>Mes Projets </h2>
+  <div class="projets-list">
+    <div class="projet">
+      <h3>Sélection variétale du maïs</h3>
+      <p>Projet portant sur l'amélioration variétale du maïs pour une meilleure résilience aux multiple stress environnementaux.</p>
+      <button onclick="ouvrirModal('modalProjets')">En savoir plus</button>
+    </div>
+    <div class="projet">
+      <h3>Sélection variétale du soja</h3>
+      <p>Étude sur la sélection de variétés de soja adaptées aux conditions climatiques actuelle et répondant aux besoins des producteurs.</p>
+      <button onclick="ouvrirModal1('modalProjets1')">En savoir plus</button>
+    </div>
+    <div class="projet">
+      <h3>Sélection participative</h3>
+      <p>Projet collaboratif impliquant les producteurs pour choisir des variétés optimales via des essais en milieu paysan.</p>
+      <button onclick="ouvrirModal2('modalProjets2')">En savoir plus</button>
+    </div>
+  </div>
+     <!-- Modal cachée -->
+  <div id="modalProjets" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="fermerModal('modalProjets')">&times;</span>
+        <h2>Essais régionaux sur le maïs</h2>
+        <img src="essai_maïs.jpeg" alt="dispositive"/>
+        <img src="evaluation.jpeg" alt="sélection variétale"/>
+      </div>
+    </div>
+    <div id="modalProjets1" class="modal1">
+      <div class="modal-content1">
+        <span class="close1" onclick="fermerModal1('modalProjets1')">&times;</span>
+        <h2>Essais régionaux sur le soja </h2>
+        <img src="essai_soja.jpeg" alt="dispositive"/>
+        <img src="croisement.jpeg" alt="croisement des variétés de soja "/>
+      </div>
+    </div>
+    <div id="modalProjets2" class="modal2">
+      <div class="modal-content2">
+        <span class="close2" onclick="fermerModal2('modalProjets2')">&times;</span>
+        <h2>Essai en milieu paysan </h2>
+        <img src="selection_participative.jpeg" alt="Sélection en milieu paysan "/>
+      </div>
+    </div>
+</section>
+<section class="competen" >
+    <h2 >Mes compétences </h2>
+  <div class="competences-list">
+    <div class="competences">
+     <h3>Maîtrises</h3>
+        <span><img src="C:\Users\etudiant\Desktop\dev\Projet\images\office.jpg" alt="Pack Office" class="icone" />Pack Office</span> 
+        <span><img src="C:\Users\etudiant\Desktop\dev\Projet\images\logiciel.png" alt="icone" class="icone" />Logiciel R, Python, QGIS </span> 
+        <span><img src="C:\Users\etudiant\Desktop\dev\Projet\images\html.png" alt="icone" class="icone" />HTML, CSS, JavaScript, VS Code</span> 
+        <span><img src="C:\Users\etudiant\Desktop\dev\Projet\images\figma.png" alt="icone" class="icone" />Figma</span> 
+    </div>
+    <div class="competences">
+      <h3>Savoirs faire</h3>
+        <span>Capacité à conduire des expérimentations</span>
+        <span>Capacité à rédiger des rapports scientifiques</span>
+        <span>Capacité d’adaptation</span> 
+        <span>Aptitude à travailler en équipe et sous pression</span> 
+        <span>Rapidité et efficacité</span> 
+        <span>Rigueur et bonne communication</span> 
+    </div>
+  </div>
+</section>
+    <section class="contact">
+      <h2>Contact</h2>
+      <p>Vous avez un projet<span class="idee"> projet en tête ? </span><br>N'hésitez pas à me <span class="idee"> contacter</span></p>
+      <form id="contact-from">
+        <label for="nom">Votre nom</label>
+        <input type="text" id="nom" name="nom" placeholder="CISSE" required>
+        <label for="prenom">Votre prénom</label>
+        <input type="text" id="prenom" name="prenom" placeholder="Jean" required> 
+        <label for="subject">Sujet</label>
+        <input type="text" id="subject" name="subject" required>
+        <label for="message">Écrivez votre message</label>
+        <textarea id="message" name="message" rows="4" minlength="20" maxlength="200"></textarea>
+        <button >Envoyer</button>
+      </form>
+    </section>
+  <footer>
+    Designed by Sèdjro Narcisse HOUNFODJI with HTML CSS JS
+    <span class="footer-right">Tous droits réservés - 2025</span>
+  </footer>
+  
+  <script src="https://cdn.emailjs.com/sdk/2.3.2/email.min.js"></script>
+<script>
+  (function(){
+    emailjs.init('rjvwAI1-Vn41XOUjv'); 
+  })();
+</script>
+  <script src="main.js"></script>
+</body>
+</html>
